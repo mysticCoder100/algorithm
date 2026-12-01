@@ -1,6 +1,7 @@
 package main
-import "fmt"
-func main() {
 
-	fmt.Println("Hello, World")
+import "github.com/mysticCoder100/algorithm/concurrency"
+
+func main() {
+	concurrency.Test()
 }
