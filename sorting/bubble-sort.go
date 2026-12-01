@@ -1,27 +1,19 @@
 package sorting
 
 func BubbleSort(list []int) {
-	size := len(list) - 1
-
-	for i := 0; i <= size; i++ { // pointer
-		for j := 0; j < size-i; j++ { // iterator
-			if list[j] > list[j+1] {
-				list[j], list[j+1] = list[j+1], list[j]
-			}
-		}
-	}
-}
-
-func ImprovedBubbleSort(list []int) {
-	size := len(list) - 1
+	readTill := len(list) - 1
 	swapped := true
-	for i := 0; i <= size && swapped; i++ { // pointer
+
+	for swapped {
 		swapped = false
-		for j := 0; j < size-i; j++ { // iterator
-			if list[j] > list[j+1] {
-				list[j], list[j+1] = list[j+1], list[j]
+		for i := 0; i < readTill; i++ {
+			if list[i] > list[i+1] {
+				temp := list[i]
+				list[i] = list[i+1]
+				list[i+1] = temp
 				swapped = true
 			}
 		}
+		readTill--
 	}
 }

@@ -1,7 +1,15 @@
 package main
 
-import "github.com/mysticCoder100/algorithm/concurrency"
+import (
+	"fmt"
+
+	"github.com/mysticCoder100/algorithm/sorting"
+)
 
 func main() {
-	concurrency.Test()
+	list := []int{4, 3, 1, 5, 7}
+
+	fmt.Println(list)
+	sorting.BubbleSort(list)
+	fmt.Println(list)
 }
