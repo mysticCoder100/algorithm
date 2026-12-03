@@ -3,9 +3,10 @@ package sorting
 func InsertionSort(list []int) {
 	size := len(list) - 1
 
-	var j, temp int
+	var j int
 	for i := 1; i <= size; i++ {
-		temp = list[i]
+		temp := list[i]
+
 		for j = i; j > 0 && list[j-1] > temp; j-- {
 			list[j] = list[j-1]
 		}

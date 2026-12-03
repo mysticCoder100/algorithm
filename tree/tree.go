@@ -5,7 +5,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/mysticCoder100/algorithm/graph"
+	"github.com/mysticcoder100/algorithm/graph"
 )
 
 /**

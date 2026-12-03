@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/mysticCoder100/algorithm/sorting"
+	"github.com/mysticcoder100/algorithm/sorting"
 )
 
 func main() {
