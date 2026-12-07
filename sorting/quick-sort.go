@@ -37,7 +37,9 @@ func partition(list []int, start int, end int) int {
 
 	for j := start; j < end; j++ {
 		if list[j] < pivot {
-			list[i], list[j] = list[j], list[i]
+			if i != j {
+				list[i], list[j] = list[j], list[i]
+			}
 			i++
 		}
 	}
